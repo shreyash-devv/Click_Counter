@@ -1,0 +1,339 @@
+/* ==========================================================================
+   Click Counter - Optimized Application Styles
+   ========================================================================== */
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 1.25rem;
+  padding: 1.75rem 1.5rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Card Header */
+.card-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title-area {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.title-area h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.utility-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 0.6rem;
+  background-color: var(--bg-card-subtle);
+  border: 1px solid var(--border-card);
+  color: var(--text-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.icon-btn:hover {
+  background-color: var(--border-card);
+  color: var(--text-main);
+}
+
+/* Counter Display */
+.counter-display-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: var(--bg-card-subtle);
+  border: 1px solid var(--border-card);
+  border-radius: 1rem;
+  padding: 1.25rem 1rem;
+}
+
+.status-indicators {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.status-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  text-transform: capitalize;
+}
+
+.status-tag.positive {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--accent-inc);
+}
+
+.status-tag.negative {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: var(--accent-dec);
+}
+
+.status-tag.zero {
+  background-color: rgba(156, 163, 175, 0.15);
+  color: var(--text-muted);
+}
+
+.status-tag.parity {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: var(--accent-primary);
+}
+
+.count-readout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0;
+}
+
+.count-value {
+  font-family: var(--font-mono);
+  font-size: clamp(3.5rem, 12vw, 5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  transition: color 0.15s ease;
+}
+
+.val-positive { color: var(--accent-inc); }
+.val-negative { color: var(--accent-dec); }
+.val-zero { color: var(--text-main); }
+
+/* Controls */
+.controls-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.step-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0.65rem;
+  background-color: var(--bg-card-subtle);
+  border: 1px solid var(--border-card);
+  border-radius: 0.75rem;
+}
+
+.step-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.step-options {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.step-btn {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.5rem;
+  color: var(--text-muted);
+  transition: all 0.15s ease;
+}
+
+.step-btn:hover {
+  color: var(--text-main);
+  background-color: var(--border-card);
+}
+
+.step-btn.active {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+/* Action Buttons Grid */
+.action-buttons-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.btn-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 1.1rem 0.5rem;
+  border-radius: 0.85rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  transition: transform 0.1s ease, filter 0.15s ease;
+  user-select: none;
+}
+
+.btn-action:hover {
+  filter: brightness(1.08);
+}
+
+.btn-action:active {
+  transform: scale(0.97);
+}
+
+.btn-dec {
+  background-color: var(--accent-dec);
+  color: #ffffff;
+}
+
+.btn-dec:hover {
+  background-color: var(--accent-dec-hover);
+}
+
+.btn-rst {
+  background-color: var(--accent-rst);
+  color: var(--text-main);
+  border: 1px solid var(--border-card);
+}
+
+.btn-rst:hover {
+  background-color: var(--accent-rst-hover);
+}
+
+.btn-inc {
+  background-color: var(--accent-inc);
+  color: #ffffff;
+}
+
+.btn-inc:hover {
+  background-color: var(--accent-inc-hover);
+}
+
+/* Real-Time Session Tracker */
+.tracker-panel {
+  background-color: var(--bg-card-subtle);
+  border: 1px solid var(--border-card);
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tracker-header h3 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.tracker-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 0.25rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 0.6rem;
+  text-align: center;
+}
+
+.stat-caption {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--text-subtle);
+  margin-bottom: 0.15rem;
+}
+
+.stat-number {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.stat-number.peak { color: var(--accent-inc); }
+.stat-number.low { color: var(--accent-dec); }
+.stat-number.ratio { font-size: 0.9rem; }
+.stat-sep { color: var(--text-subtle); }
+
+/* Card Footer */
+.card-footer {
+  text-align: center;
+  border-top: 1px solid var(--border-card);
+  padding-top: 0.85rem;
+}
+
+.shortcut-hints {
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+}
+
+kbd {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.35rem;
+  background-color: var(--bg-card-subtle);
+  border: 1px solid var(--border-card);
+  color: var(--text-muted);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 440px) {
+  .counter-card {
+    padding: 1.25rem 1rem;
+    gap: 1rem;
+  }
+
+  .action-buttons-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .btn-action {
+    flex-direction: row;
+    gap: 0.6rem;
+    padding: 0.85rem;
+  }
+
+  .tracker-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

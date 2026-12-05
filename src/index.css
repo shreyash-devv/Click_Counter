@@ -1,0 +1,78 @@
+/* CSS Reset & System Tokens */
+:root {
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Dark Theme Palette (Default) */
+  --bg-canvas: #090d16;
+  --bg-card: #121826;
+  --bg-card-subtle: #1a2234;
+  --border-card: #263248;
+
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-subtle: #6b7280;
+
+  --accent-inc: #10b981;
+  --accent-inc-hover: #059669;
+  --accent-dec: #ef4444;
+  --accent-dec-hover: #dc2626;
+  --accent-rst: #475569;
+  --accent-rst-hover: #334155;
+
+  --accent-primary: #6366f1;
+  --accent-primary-hover: #4f46e5;
+
+  --focus-ring: 2px solid #818cf8;
+}
+
+[data-theme='light'] {
+  --bg-canvas: #f3f4f6;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f9fafb;
+  --border-card: #e5e7eb;
+
+  --text-main: #111827;
+  --text-muted: #4b5563;
+  --text-subtle: #9ca3af;
+
+  --accent-inc: #059669;
+  --accent-inc-hover: #047857;
+  --accent-dec: #dc2626;
+  --accent-dec-hover: #b91c1c;
+  --accent-rst: #e2e8f0;
+  --accent-rst-hover: #cbd5e1;
+
+  --accent-primary: #4f46e5;
+  --accent-primary-hover: #4338ca;
+
+  --focus-ring: 2px solid #4f46e5;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
